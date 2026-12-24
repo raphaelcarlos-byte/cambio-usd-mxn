@@ -3728,5 +3728,10 @@
     "date": "2026-12-24",
     "rate": 19.9072,
     "source": "banxico"
+  },
+  {
+    "date": "2026-12-25",
+    "rate": 19.851,
+    "source": "banxico"
   }
 ]
